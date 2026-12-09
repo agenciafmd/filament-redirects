@@ -23,6 +23,9 @@
         "laravel": {
             "providers": [
                 "Agenciafmd\\Redirects\\Providers\\RedirectServiceProvider"
+            ],
+            "filament-admix-plugins": [
+                "Agenciafmd\\Redirects\\RedirectsPlugin"
             ]
         }
     }
