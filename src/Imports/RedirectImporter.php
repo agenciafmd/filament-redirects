@@ -57,20 +57,20 @@ final class RedirectImporter extends Importer
         return $body;
     }
 
+    /**
+     * Busca a origem já cadastrada (inclusive na lixeira) e a deixa ativa e fora da lixeira ao salvar.
+     */
     #[Override]
     public function resolveRecord(): Redirect
     {
-        /** @var Redirect */
-        return Redirect::query()
+        /** @var Redirect $redirect */
+        $redirect = Redirect::query()
             ->withTrashed()
             ->firstOrNew([
                 'from' => $this->data['from'],
             ]);
-    }
 
-    protected function beforeSave(): void
-    {
-        $this->record->forceFill([
+        return $redirect->forceFill([
             'is_active' => true,
             'deleted_at' => null,
         ]);

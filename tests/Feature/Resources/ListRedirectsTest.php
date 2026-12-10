@@ -35,7 +35,7 @@ it('requests a redirects import guessing the spreadsheet columns', function (): 
         ->callMountedAction()
         ->assertHasNoFormErrors();
 
-    $imports->assertDispatched(RedirectImporter::class, static fn ($import, array $columnMap): bool => $columnMap === [
+    $imports->assertDispatched(RedirectImporter::class, static fn (Import $import, array $columnMap): bool => $columnMap === [
         'from' => 'De',
         'to' => 'Para',
         'type' => 'Tipo',
