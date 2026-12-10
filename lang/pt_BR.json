@@ -5,5 +5,8 @@
     "To": "Para",
     "Type": "Tipo",
     "Permanente (301)": "Permanente (301)",
-    "Temporário (302)": "Temporário (302)"
+    "Temporário (302)": "Temporário (302)",
+    "import": "importar",
+    "The redirects import has completed and :count rows were imported.": "A importação de redirecionamentos foi concluída e :count linhas foram importadas.",
+    ":count rows failed to import.": ":count linhas falharam na importação."
 }

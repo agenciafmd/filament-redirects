@@ -41,6 +41,16 @@ final class RedirectResource extends Resource
         return __('Redirects');
     }
 
+    /**
+     * @return array{import: string}
+     */
+    public static function getExtraPermissions(): array
+    {
+        return [
+            'import' => __('import'),
+        ];
+    }
+
     public static function getNavigationSort(): ?int
     {
         $navigationSort = config('filament-redirects.navigation_sort');

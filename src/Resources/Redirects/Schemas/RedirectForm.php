@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Agenciafmd\Redirects\Resources\Redirects\Schemas;
 
 use Agenciafmd\Admix\Resources\Infolists\Components\DateTimeEntry;
+use Agenciafmd\Redirects\Services\RedirectService;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Toggle;
@@ -39,7 +40,7 @@ final class RedirectForm
                                     TextInput::make('from')
                                         ->translateLabel()
                                         ->prefix(config()->string('app.url'))
-                                        ->dehydrateStateUsing(static fn (?string $state): string => '/' . mb_trim($state ?? '', '/'))
+                                        ->dehydrateStateUsing(static fn (?string $state): string => RedirectService::make()->normalizeFrom($state))
                                         ->required(),
                                     TextInput::make('to')
                                         ->translateLabel()

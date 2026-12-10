@@ -108,6 +108,10 @@ O campo "De" é comparado com o caminho da requisição, sem as barras do iníci
 
 Qualquer URL que comece com `antigo-blog/` será redirecionada.
 
+### Importação por planilha
+
+O botão **Importar** da listagem usa o `SpreadsheetImportAction`, uma extensão do `ImportAction` do Filament que também aceita planilhas `.xlsx` e `.ods` (a primeira aba é convertida em CSV), com o `RedirectImporter`. Ele recebe o arquivo com as colunas `de`, `para` e `tipo` (301 ou 302, opcional; o padrão é 301), permite mapear as colunas e oferece um CSV de exemplo. O host é removido do `de`, seguindo a mesma regra do formulário, e uma origem já cadastrada (inclusive na lixeira) é atualizada e reativada. Linhas sem `de` ou sem um `para` válido vão para o CSV de falhas. A importação roda na fila e avisa pela notificação do painel ao terminar. O botão usa a permissão extra `import` nos Grupos.
+
 ### Cache
 
 Os redirecionamentos ativos ficam em cache (chave `use-redirect-package`), que é limpo automaticamente ao salvar, excluir, restaurar ou remover definitivamente um redirecionamento.
