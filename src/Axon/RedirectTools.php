@@ -32,7 +32,7 @@ final class RedirectTools extends ResourceTools
             'from' => ['type' => 'string', 'title' => __('From'), 'description' => 'Caminho deste site que redireciona (ex.: /pagina-antiga).'],
             'to' => ['type' => 'string', 'title' => __('To'), 'format' => 'uri', 'description' => 'URL completa do destino.'],
             'type' => ['type' => 'string', 'title' => __('Type'), 'enum' => ['301', '302'], 'description' => '301 permanente (padrão), 302 temporário.'],
-            'is_active' => ['type' => 'boolean', 'title' => __('Active')],
+            'is_active' => ['type' => 'boolean', 'title' => __('Is active')],
         ];
     }
 
