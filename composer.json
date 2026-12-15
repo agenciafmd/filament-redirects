@@ -26,7 +26,13 @@
             ],
             "filament-admix-plugins": [
                 "Agenciafmd\\Redirects\\RedirectsPlugin"
+            ],
+            "axon-tools": [
+                "Agenciafmd\\Redirects\\Axon\\RedirectTools"
             ]
         }
+    },
+    "suggest": {
+        "agenciafmd/filament-axon": "Publica o CRUD de redirecionamentos no agente do admix."
     }
 }
