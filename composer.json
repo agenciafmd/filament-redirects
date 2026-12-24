@@ -29,6 +29,9 @@
             ],
             "axon-tools": [
                 "Agenciafmd\\Redirects\\Axon\\RedirectTools"
+            ],
+            "axon-skills": [
+                "Agenciafmd\\Redirects\\Axon\\BulkRedirectsSkill"
             ]
         }
     },
